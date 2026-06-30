@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0010/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0010/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 道要靈衹神鬼品經
+  date: '2015-08-29 02:25:27.356732'
+  source:
+    repository: kanripo
+    path: KR5g0010
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0010_000-ZTDZ.yaml, hash: 'sha256:e60efd4a029678afc3fc06e66fd82a9727a418edf5cce3b4e2c0ab4fd38b4fea'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0010_000-ZTDZ.markers.yaml, hash: 'sha256:a947c23a7166ac6989a724f976dc623065c52c0ed17b2666e42b86ba1da6a9b3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0010_SJB_000-280384c
+    span:
+    - body
+    - 0
+    - 6180
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:67e1739167d3555f13c9e97254497fd15922cb6fda341d42401b53c73f8aa77b
